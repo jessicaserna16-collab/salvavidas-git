@@ -5,3 +5,4 @@ Café con leche ... $3.500
 ERROR: precio en cero
 Pandebono ........ $0
 Producto 1 .......$10.000
+Producto 2 .......$20.000
