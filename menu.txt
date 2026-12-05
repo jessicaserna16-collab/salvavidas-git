@@ -4,3 +4,4 @@ Tinto ............ $2.000
 Café con leche ... $3.500
 ERROR: precio en cero
 Pandebono ........ $0
+Producto 1 .......$10.000
